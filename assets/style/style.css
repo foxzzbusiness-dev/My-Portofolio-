@@ -1,0 +1,170 @@
+body {
+    background: linear-gradient(135deg, #6a5acd 0%, #e9ecef 50%, #3a397a 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    scroll-behavior: smooth;
+    padding-top: 70px;
+    line-height: 1.6;
+}
+.navbar {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+.navbar.scrolled {
+    background-color: rgba(33, 37, 41, 0.95) !important;
+    backdrop-filter: blur(6px);
+}
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.8s ease-in-out;
+}
+.profileimage {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+leimage:hover {
+    transform: scale(1.05);
+}
+.profile h2 {
+    margin-top: 20px;
+    color: #3a397a;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+.profile h3 {
+    margin-top: 5px;
+    color: #555;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.profile p {
+    color: #555;
+    max-width: 600px;
+}
+
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.project-card img {
+  transition: transform 0.5s ease;
+}
+.project-card:hover img {
+  transform: scale(1.1);
+}
+
+.project-card img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+
+.BIODATA {
+    margin-top: 50px;
+    background: #ffffffd9;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding: 40px 20px;
+}
+.BIODATA h4 {
+    color: #1f1075;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+.btn {
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    transform: scale(1.05);
+}
+.footer {
+    background: linear-gradient(90deg, #343a40, #2b2b2b);
+    color: white;
+    padding: 40px 0;
+}
+.footer a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+.footer a:hover {
+    color: #ffc107;
+}
+@media (max-width: 768px) {
+    .profile {
+        margin-top: 40px;
+        padding: 20px;
+    }
+    .profileimage {
+        width: 140px;
+        height: 140px;
+}
+}
+    .profile h2 {
+        font-size: 1.8rem;
+    }
+    .profile h3 {
+        font-size: 1.2rem;
+    }
+    .BIODATA {
+        padding: 20px;
+    }
+    .BIODATA h4 {
+        font-size: 1.2rem;
+    }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-15px);
+  }
+  60% {
+    transform: translateY(-7px);
+  }
+}
+
+.rurr-animate {
+  animation: bounce 0.8s;
+  color: #ff4d6d !important; /* warna berubah sebentar */
+  text-shadow: 0 0 10px rgba(255, 77, 109, 0.7);
+}
+

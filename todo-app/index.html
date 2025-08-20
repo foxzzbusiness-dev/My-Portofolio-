@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Todo App</title>
+  <style>
+    body { font-family: Arial; display: flex; justify-content: center; padding: 50px; }
+    .todo { width: 300px; }
+    input, button { padding: 8px; margin-top: 5px; }
+    ul { list-style: none; padding: 0; }
+    li { background: #f4f4f9; margin: 5px 0; padding: 8px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div class="todo">
+    <h2>Todo App</h2>
+    <input type="text" id="task" placeholder="Tulis tugas...">
+    <button onclick="addTask()">Tambah</button>
+    <ul id="list"></ul>
+  </div>
+  
+  <script>
+    function addTask() {
+      const taskInput = document.getElementById("task");
+      const task = taskInput.value.trim();
+      if(task === "") return;
+
+      const li = document.createElement("li");
+      li.innerHTML = `${task} <button onclick="this.parentElement.remove()">X</button>`;
+      document.getElementById("list").appendChild(li);
+      taskInput.value = "";
+    }
+  </script>
+</body>
+</html>
